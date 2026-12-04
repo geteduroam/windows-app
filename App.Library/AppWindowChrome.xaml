@@ -54,6 +54,7 @@
 
                             <Button Grid.Column="1" 
                                     x:Name="AppMenu"
+                                    AutomationProperties.Name="{x:Static lang:Resources.ApplicationMenuAccessibleName}"
                                     Content="{StaticResource MenuIcon}"
                                     HorizontalAlignment="Right"
                                     FontSize="16"

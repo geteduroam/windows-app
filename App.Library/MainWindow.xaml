@@ -93,7 +93,8 @@
             <ContentControl x:Name="PageContent" 
                         Grid.Row="1"
                         Margin="{StaticResource PageContent-Margin}"
-                        Content="{Binding ActiveContent}"
+                        Content="{Binding ActiveContent, NotifyOnTargetUpdated=True}"
+                        TargetUpdated="PageContent_OnTargetUpdated"
                         ContentTemplateSelector="{DynamicResource LocalDataTemplateSelector}" />
 
             <StackPanel x:Name="Buttons" 
@@ -105,12 +106,14 @@
                 <Button x:Name="Previous"
                             Command="{Binding ActiveContent.PreviousCommand}"
                             Content="{Binding ActiveContent.PreviousTitle}"
+                            AutomationProperties.Name="{Binding ActiveContent.PreviousAccessibleName, FallbackValue={x:Static lang:Resources.ButtonPrevious}}"
                             Style="{DynamicResource NavigationButton}" 
                             Visibility="{Binding ShowNavigatePrevious, Converter={StaticResource BooleanToVisibilityConverter}}"/>
 
                 <Button x:Name="Next"                 
                         Command="{Binding ActiveContent.NextCommand}"
                         Content="{Binding ActiveContent.NextTitle}"
+                        AutomationProperties.Name="{Binding ActiveContent.NextTitle}"
                         IsDefault="true"
                         Style="{DynamicResource NavigationButton}" 
                         Visibility="{Binding ShowNavigateNext, Converter={StaticResource BooleanToVisibilityConverter}}"/>

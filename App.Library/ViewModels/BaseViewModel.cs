@@ -37,6 +37,7 @@ public abstract class BaseViewModel : NotifyPropertyChanged
     public virtual bool ShowLogo => false;
 
     public virtual string PreviousTitle => SharedResources.ButtonPrevious;
+    public virtual string PreviousAccessibleName => this.PreviousTitle;
 
     public virtual string NextTitle => SharedResources.ButtonNext;
 

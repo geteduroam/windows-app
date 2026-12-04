@@ -2,6 +2,7 @@
 
 using EduRoam.Connect.Eap;
 using EduRoam.Connect.Tasks.Connectors;
+using EduRoam.Localization;
 
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -15,6 +16,9 @@ namespace App.Library.ViewModels
         {
             Task.Run(this.ConnectAsync);
         }
+
+        public override string PageTitle =>
+            string.Format(Resources.EnrollmentConnectionTitle, this.eapConfig.InstitutionInfo.DisplayName);
 
         public override bool ShowNavigateNext => false;
 

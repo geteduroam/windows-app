@@ -698,4 +698,31 @@ return to the app.</value>
   <data name="ConnectTryingToConnectIn" xml:space="preserve">
     <value>Trying to connect in {0} seconds.</value>
   </data>
+  <data name="EnrollmentCertificatesPurpose" xml:space="preserve">
+    <value>Install the listed certificates so Windows can verify the Wi-Fi server before connecting.</value>
+  </data>
+  <data name="EnrollmentCertificatesTitle" xml:space="preserve">
+    <value>Certificates for {0}</value>
+  </data>
+  <data name="EnrollmentChangeProfile" xml:space="preserve">
+    <value>Select another profile. Currently selected: {0}</value>
+  </data>
+  <data name="EnrollmentConnectionTitle" xml:space="preserve">
+    <value>Wi-Fi connection for {0}</value>
+  </data>
+  <data name="EnrollmentCurrentProfile" xml:space="preserve">
+    <value>Currently selected: {0}</value>
+  </data>
+  <data name="EnrollmentInstallRoot" xml:space="preserve">
+    <value>Install trusted root certificate {0}</value>
+  </data>
+  <data name="EnrollmentPreviousProfile" xml:space="preserve">
+    <value>Previous, review {0}</value>
+  </data>
+  <data name="EnrollmentRootInstalled" xml:space="preserve">
+    <value>Trusted root certificate installed: {0}</value>
+  </data>
+  <data name="ApplicationMenuAccessibleName" xml:space="preserve">
+    <value>Application menu</value>
+  </data>
 </root>

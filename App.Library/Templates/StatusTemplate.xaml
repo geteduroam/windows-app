@@ -49,10 +49,13 @@
                 <Button.Style>
                     <Style TargetType="{x:Type Button}" BasedOn="{StaticResource BlueButtonStyle}">
                         <Setter Property="Content" Value="{Binding ConnectToResource}" />
+                        <Setter Property="AutomationProperties.Name" Value="{Binding ConnectToResource}" />
 
                         <Style.Triggers>
                             <DataTrigger Binding="{Binding ShowProfileStatus}" Value="True">
                                 <Setter Property="Content" Value="{x:Static lang:Resources.ProfileSelectOtherInstitution}" />
+                                <Setter Property="AutomationProperties.Name"
+                                        Value="{Binding ProfileName, StringFormat={x:Static lang:Resources.EnrollmentChangeProfile}}" />
                             </DataTrigger>
                         </Style.Triggers>
                     </Style>
