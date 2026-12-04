@@ -33,6 +33,7 @@
                     VerticalAlignment="Top"                    
                     Command="{Binding InstallCommand}"
                     IsEnabled="{Binding IsInstalled, Converter={StaticResource InverseBooleanConverter}}"
+                    AutomationProperties.Name="{Binding AccessibleName}"
                     Style="{DynamicResource InstallButtonStyle}" />
             </Grid>
 

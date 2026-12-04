@@ -15,7 +15,8 @@
             </Grid.RowDefinitions>
 
             <TextBlock Grid.Row="0" 
-                       Text="{Binding Status}" 
+                       Text="{Binding Status, NotifyOnTargetUpdated=True}"
+                       AutomationProperties.LiveSetting="Polite"
                        TextWrapping="Wrap" 
                        TextAlignment="Center" 
                        Margin="5" />

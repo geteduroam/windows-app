@@ -133,7 +133,7 @@
                 </Grid.RowDefinitions>
                 <TextBlock
                     Margin="5"
-                    Text="{x:Static lang:Resources.ProfileNotAffiliatedInstitution}"
+                    Text="{Binding Name, StringFormat={x:Static lang:Resources.EnrollmentCurrentProfile}}"
                     TextAlignment="Center"
                     Visibility="{Binding Owner.SelfTestSuccess, Converter={StaticResource BooleanToVisibilityConverter}}"
                     TextWrapping="Wrap" />
@@ -147,6 +147,7 @@
                     VerticalAlignment="Top"
                     Command="{Binding SelectOtherInstitutionCommand}"
                     Content="{x:Static lang:Resources.ProfileSelectOtherInstitution}"
+                    AutomationProperties.Name="{Binding Name, StringFormat={x:Static lang:Resources.EnrollmentChangeProfile}}"
                     Visibility="{Binding Owner.SelfTestSuccess, Converter={StaticResource BooleanToVisibilityConverter}}"
                     Style="{DynamicResource WhiteButtonStyle}" />
             </Grid>

@@ -1739,5 +1739,60 @@ namespace EduRoam.Localization {
                 return ResourceManager.GetString("Yes", resourceCulture);
             }
         }
+
+        public static string ApplicationMenuAccessibleName {
+            get {
+                return ResourceManager.GetString("ApplicationMenuAccessibleName", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentCertificatesPurpose {
+            get {
+                return ResourceManager.GetString("EnrollmentCertificatesPurpose", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentCertificatesTitle {
+            get {
+                return ResourceManager.GetString("EnrollmentCertificatesTitle", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentChangeProfile {
+            get {
+                return ResourceManager.GetString("EnrollmentChangeProfile", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentConnectionTitle {
+            get {
+                return ResourceManager.GetString("EnrollmentConnectionTitle", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentCurrentProfile {
+            get {
+                return ResourceManager.GetString("EnrollmentCurrentProfile", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentInstallRoot {
+            get {
+                return ResourceManager.GetString("EnrollmentInstallRoot", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentPreviousProfile {
+            get {
+                return ResourceManager.GetString("EnrollmentPreviousProfile", resourceCulture);
+            }
+        }
+
+        public static string EnrollmentRootInstalled {
+            get {
+                return ResourceManager.GetString("EnrollmentRootInstalled", resourceCulture);
+            }
+        }
+
     }
 }

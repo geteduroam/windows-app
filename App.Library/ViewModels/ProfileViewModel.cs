@@ -33,6 +33,7 @@ namespace App.Library.ViewModels
         }
 
         public override string PageTitle => this.Name;
+        public override bool ShowNavigatePrevious => this.Owner.State.NavigationHistory.Any();
 
         public DelegateCommand NavigateWebCommand { get; private set; }
 

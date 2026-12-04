@@ -1,5 +1,6 @@
 ﻿using EduRoam.Connect.Eap;
 using EduRoam.Connect.Tasks;
+using EduRoam.Localization;
 
 using System;
 using System.Collections.ObjectModel;
@@ -38,7 +39,13 @@ namespace App.Library.ViewModels
             }
         }
 
-        public override string PageTitle => string.Empty;
+        public override string PageTitle =>
+            string.Format(Resources.EnrollmentCertificatesTitle, this.eapConfig.InstitutionInfo.DisplayName);
+
+        public override string PreviousAccessibleName =>
+            this.Owner.State.NavigationHistory.FirstOrDefault() is ProfileViewModel profile
+            ? string.Format(Resources.EnrollmentPreviousProfile, profile.Name)
+            : base.PreviousAccessibleName;
 
         public ObservableCollection<CertificateInstallerViewModel> Installers { get; }
 
