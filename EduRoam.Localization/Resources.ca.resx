@@ -131,10 +131,10 @@
 amb tota la configuració.</value>
   </data>
   <data name="AppCommandLineHelpFlagsRefresh" xml:space="preserve">
-    <value>Actualiza el certificat d'usuari amb un token d'actualització.
+    <value>Actualitza el certificat d'usuari amb un token d'actualització.
 S'activa automàticament per una tasca programada.
 /force : 
-Actualiza el certificat d'usuari amb un token d'actualització.
+Actualitza el certificat d'usuari amb un token d'actualització.
 Actualitzarà el perfil encara que el període de validesa
 del certificat actual tingui una 3a part restant.</value>
   </data>
@@ -271,8 +271,9 @@ Excepció: {0}</value>
 No s'ha pogut connectar perquè no s'ha trobat cap configuració EAP.</value>
   </data>
   <data name="ErrorConfiguredButProbablyOutOfCoverage" xml:space="preserve">
-    <value>Tot està configurat!
-No es pot connectar a {0}, probablement estàs fora de cobertura.</value>
+    <value>La configuració ha finalitzat correctament.
+
+Ara no es pot establir la connexió amb {0} perquè la xarxa és fora de l'abast. Quan hi hagi cobertura, el dispositiu es connectarà a {0}.</value>
   </data>
   <data name="ErrorConfiguredButUnableToConnect" xml:space="preserve">
     <value>Tot està configurat!
@@ -370,14 +371,14 @@ Excepció: {0}</value>
     <value>{0} hores més</value>
   </data>
   <data name="ChoiceKeyYes" xml:space="preserve">
-    <value>i</value>
+    <value>s</value>
     <comment>Single button press for "yes" in terminal</comment>
   </data>
   <data name="LabelAccountValidFor" xml:space="preserve">
     <value>El vostre compte és vàlid per a</value>
   </data>
   <data name="LabelEmail" xml:space="preserve">
-    <value>E-mail</value>
+    <value>Correu electrònic</value>
   </data>
   <data name="LabelHelp" xml:space="preserve">
     <value>Ajuda</value>
@@ -490,7 +491,7 @@ Excepció: {0}</value>
     <value>Informació de contacte</value>
   </data>
   <data name="ProfileEmail" xml:space="preserve">
-    <value>Email</value>
+    <value>Correu electrònic</value>
   </data>
   <data name="ProfileLabel" xml:space="preserve">
     <value>Nom de perfil</value>
@@ -542,7 +543,7 @@ Excepció: {0}</value>
     <value>Termes d'ús</value>
   </data>
   <data name="UninstallNotification" xml:space="preserve">
-    <value>L'aplicació i la seva configuració s'han desinstal·lat.</value>
+    <value>S'han eliminat {0} i la seva configuració.</value>
   </data>
   <data name="Username" xml:space="preserve">
     <value>Nom d'usuari</value>
@@ -600,7 +601,7 @@ Excepció: {0}</value>
     <comment>Single emoji</comment>
   </data>
   <data name="Yes" xml:space="preserve">
-    <value>Yes</value>
+    <value>Sí</value>
   </data>
   <data name="EmojiYes" xml:space="preserve">
     <value>✓</value>
@@ -610,7 +611,7 @@ Excepció: {0}</value>
     <value>No</value>
   </data>
   <data name="OK" xml:space="preserve">
-    <value>OK</value>
+    <value>D'acord</value>
   </data>
   <data name="NoConnection" xml:space="preserve">
     <value>{0} requereix una connexió a internet activa.</value>
@@ -619,76 +620,82 @@ Excepció: {0}</value>
     <value>Connecta't a {0}</value>
   </data>
   <data name="ExampleRealm" xml:space="preserve">
-    <value>example</value>
+    <value>exemple</value>
   </data>
   <data name="ProfileRenewCertificate" xml:space="preserve">
-    <value>Renew account</value>
+    <value>Renova el compte</value>
   </data>
   <data name="ProfileRepairCertificate" xml:space="preserve">
-    <value>Repair your account</value>
+    <value>Repara el compte</value>
   </data>
   <data name="CheckCertificateToastButton" xml:space="preserve">
-    <value>Renew account</value>
+    <value>Renova el compte</value>
   </data>
   <data name="CheckCertificateToastP1" xml:space="preserve">
-    <value>Your {0} account is about to expire.</value>
+    <value>El teu compte de {0} és a punt de caducar.</value>
   </data>
   <data name="CheckCertificateToastP2" xml:space="preserve">
-    <value>You have {0} days left, please renew your account.</value>
+    <value>Et queden {0} dies. Renova el compte.</value>
   </data>
   <data name="UpdateAvailable" xml:space="preserve">
-    <value>Update available</value>
+    <value>Actualització disponible</value>
   </data>
   <data name="UpdateCurrentFileNewer" xml:space="preserve">
-    <value>The installed version of {0} is older then this version. Do you want to update?</value>
+    <value>La versió instal·lada de {0} és anterior a aquesta. Vols actualitzar-la?</value>
   </data>
   <data name="VersionNoLongerSupported" xml:space="preserve">
-    <value>{0} version {1} is no longer supported. Newest version is {2}</value>
+    <value>La versió {1} de {0} ja no té suport. La versió més recent és la {2}.</value>
   </data>
   <data name="Connected" xml:space="preserve">
-    <value>You are now connected to {0}.</value>
+    <value>Ja tens connexió a {0}.</value>
   </data>
   <data name="UninstallNotificationTitle" xml:space="preserve">
-    <value>Uninstall {0}</value>
+    <value>Desinstal·la {0}</value>
   </data>
   <data name="ButtonAppConnect" xml:space="preserve">
-    <value>Connect to {0}</value>
+    <value>Connecta't a {0}</value>
   </data>
   <data name="InstallSuccess" xml:space="preserve">
-    <value>{0} has been successfully installed.</value>
+    <value>S'ha instal·lat {0} correctament.</value>
   </data>
   <data name="InstallTitle" xml:space="preserve">
-    <value>{0} installation</value>
+    <value>Instal·lació de {0}</value>
   </data>
   <data name="OAuthResponseAcceptedTitle" xml:space="preserve">
-    <value>The app has been authorised.</value>
+    <value>S'ha autoritzat l'aplicació.</value>
   </data>
   <data name="OAuthResponseRejectedTitle" xml:space="preserve">
-    <value>Authorisation has been rejected.</value>
+    <value>S'ha denegat l'autorització.</value>
   </data>
   <data name="OAuthResponseCloseMessage" xml:space="preserve">
-    <value>You may now close this tab and
-return to the app.</value>
+    <value>Ja pots tancar aquesta pestanya i
+tornar a l'aplicació.</value>
   </data>
   <data name="OAuthAuthorizationTitle" xml:space="preserve">
-    <value>Authorisation</value>
+    <value>Autorització</value>
   </data>
   <data name="ErrorOccurredWhileRetreivingProfile" xml:space="preserve">
-    <value>Error occurred while retrieving LetsWifi or EAP profile</value>
+    <value>S'ha produït un error en obtenir el perfil de LetsWiFi o d'EAP.</value>
   </data>
   <data name="IncompatibleVersionMessage" xml:space="preserve">
-    <value>This version of {0} is for a different processor architecture than your machine.</value>
+    <value>Aquesta versió de {0} no és compatible amb l'arquitectura del processador de l'ordinador.</value>
   </data>
   <data name="UpdateAvailableWithVersionNo" xml:space="preserve">
-    <value>{0} {1} is available.</value>
+    <value>Ja està disponible la versió {1} de {0}.</value>
   </data>
   <data name="UpdateNowButton" xml:space="preserve">
-    <value>Update now</value>
+    <value>Actualitza ara</value>
   </data>
   <data name="OpenBrowserButton" xml:space="preserve">
-    <value>Open browser</value>
+    <value>Obre el navegador</value>
   </data>
   <data name="CopyLinkButton" xml:space="preserve">
-    <value>Copy link</value>
+    <value>Copia l'enllaç</value>
+  </data>
+  <data name="ConnectTryingToConnect" xml:space="preserve">
+    <value>S'està intentant establir la connexió. Espera un moment...</value>
+  </data>
+  <data name="ConnectTryingToConnectIn" xml:space="preserve">
+    <value>S'intentarà establir la connexió d'aquí a {0} segons.</value>
   </data>
 </root>
